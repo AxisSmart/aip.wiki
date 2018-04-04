@@ -25,7 +25,11 @@
 >  }   
 >}  
    
-  
+curl命令：  
+curl -X GET \  
+    -H "x-ms-sh-appkey:您app的appkey" \  
+    -H  "x-ms-sh-amazontoken:获取到的amazon token" \  
+    "https://header/user/device/list"  
 
 ## 获取设备和场景列表  
   
