@@ -10,12 +10,19 @@
 访问地址：/user/device/list  
 返回数据格式：  
 > {
->    "errorCode":0,  
->    "data":  
->    {  
->        "deviceList":  
->          [{"deviceId":"101","deviceTypeId":1,"deviceTypeName":"LIGHT_IO","customerName":"light","state":true}]  
->    }  
+>  "errorCode":0,  
+>  "data":  
+>  {  
+>    "deviceList": [  
+>      {
+>        "deviceId":"101",  
+>        "deviceTypeId":1,  
+>        "deviceTypeName":"LIGHT_IO",  
+>        "customerName":"light",  
+>        "state":true  
+>      }  
+>    ]    
+>  }   
 >}  
    
   
