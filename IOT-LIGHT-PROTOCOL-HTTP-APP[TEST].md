@@ -34,6 +34,6 @@ curl -X GET \
 ## 1.2 获取设备和场景列表  
   
 ## 1.3 获取单个设备的当前状态信息  
-访问地址：/user/device/someone:deviceid  
+访问地址：/user/device/someone/:deviceid  
 其中deviceId可以在获取设备列表的时候获取。  
   
