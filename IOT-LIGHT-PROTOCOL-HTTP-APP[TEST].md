@@ -4,9 +4,9 @@
 * 设备管理    
 * 设备控制  
 
-# 设备管理  
+# 1 设备管理  
 
-## 获取设备列表  
+## 1.1 获取设备列表  
 访问地址：/user/device/list  
 返回数据格式：  
 > {
@@ -31,5 +31,9 @@ curl -X GET \
     -H  "x-ms-sh-amazontoken:获取到的amazon token" \  
     "https://header/user/device/list"  
 
-## 获取设备和场景列表  
+## 1.2 获取设备和场景列表  
+  
+## 1.3 获取单个设备的当前状态信息  
+访问地址：/user/device/someone:deviceid  
+其中deviceId可以在获取设备列表的时候获取。  
   
